@@ -12,7 +12,7 @@ Vervolgens gingen we de interaction en navigatie ontwerpen. Hierdoor kregen we e
 Tijdens het bouwen zorgde ik onder andere voor de accordions. De accordions maakte ik via een functie in javascript. De styles probeerde ik zo gelijk mogelijk te maken als de huisstijl die Oba ons gestuurd heeft. Ik hield me bijvoorbeeld aan de huisstijlen kleuren wit en rood. Ik merkte dat de accordions op de oba website wat simpel en niet overzichtelijk was. Dit probeerde ik te verbeteren door de accordions een background-color te geven, hierdoor is het overzichtelijker omdat je nu ziet welke uitleg bij welke kopje hoort. Ook heb ik bij alle componenten een beschrijving neergezet van de doelstelling en functie van de component.
 
 ### Integreren
-
+Voor het integreren heb ik mijn code gepusht op GitHub en de website live gedeelte. Ook heb ik de issues openstaan op GitHub.
 
 ### Testen
 
